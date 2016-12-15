@@ -3,8 +3,8 @@
 - %NICK.#% : Trims pokemon name by #. %NICK.3% -> Sno  
 
 **Level**
-- %LVL% : Shows pokemon level with one decimal. %LVL% -> 2.5
-- %LVL.#% : Round up and trims pokemon level by # decimals. %LVL.0% -> 3. %LVL.2% -> 2.50
+- %LVL% : Shows pokemon level with one decimal. %LVL% -> 10.0
+- %LVL.#% : Round up and trims pokemon level by # decimals. %LVL.0% -> 3. %LVL.10% -> 2.50
 - %LVLP% : Same as %LVL% but add leading zeros. %LVLP% -> 02.5
 - %LVLP.#% : Same as %LVL.#% but add leading zeros. %LVLP.0% -> 03. %LVLP.2% -> 02.50  
 
